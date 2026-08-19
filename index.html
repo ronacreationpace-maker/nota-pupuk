@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nota Pupuk</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div>
+<h1>📦 NOTA PUPUK</h1>
+
+<div class="nama-pengguna">
+    👤 Pak Sujarwo
+</div>
+
+<p>
+    Kelola nota dengan mudah
+</p>
+            </div>
+        </header>
+
+
+        <!-- ISI UTAMA -->
+        <main class="container">
+
+            <!-- DAFTAR NOTA -->
+            <div id="daftarNota"></div>
+
+            <!-- BELUM DI SCAN -->
+            <button class="menu-card belum" onclick="bukaBelumScan()">
+
+                <div class="icon">
+                    📄
+                </div>
+
+                <div class="menu-text">
+                    <h2>BELUM DI SCAN</h2>
+                    <p>Nota yang masih bisa digunakan</p>
+                </div>
+
+                <div class="jumlah">
+                    <span id="jumlahBelum">0</span>
+                </div>
+
+            </button>
+
+
+            <!-- SUDAH DI SCAN -->
+            <button class="menu-card sudah" onclick="bukaSudahScan()">
+
+                <div class="icon">
+                    ✅
+                </div>
+
+                <div class="menu-text">
+                    <h2>SUDAH DI SCAN</h2>
+                    <p>Nota yang sudah digunakan</p>
+                </div>
+
+                <div class="jumlah">
+                    <span id="jumlahSudah">0</span>
+                </div>
+
+            </button>
+
+
+            <!-- JOIN TEMAN -->
+            <button class="menu-card join" onclick="bukaJoinTeman()">
+
+                <div class="icon">
+                    🤝
+                </div>
+
+                <div class="menu-text">
+                    <h2>JOIN TEMAN</h2>
+                    <p>Nota yang digunakan bersama teman</p>
+                </div>
+
+                <div class="jumlah">
+                    <span id="jumlahJoin">0</span>
+                </div>
+
+            </button>
+
+
+            <!-- TAMBAH PDF -->
+<button class="tambah-pdf" onclick="pilihPDF()">
+
+
+    <span class="pdf-icon">📥</span>
+
+    <span>
+        TAMBAH PDF NOTA
+    </span>
+
+</button>
+
+<input
+    type="file"
+    id="filePDF"
+    accept="application/pdf"
+    style="display: none;"
+    onchange="pdfDipilih(event)"
+>
+<!-- HAPUS SEMUA NOTA -->
+
+<button
+    class="hapus-semua"
+    onclick="hapusSemuaNota()"
+>
+    🗑️ HAPUS SEMUA NOTA
+</button>
+
+        </main>
+
+
+        <!-- INFORMASI -->
+        <div class="info">
+            <p>📌 Nota akan tersimpan di HP ini</p>
+        </div>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>Nota Pupuk • Versi 1.0</p>
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
